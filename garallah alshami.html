@@ -85,6 +85,15 @@
       50%{ text-shadow:0 0 18px #00ffe0, 0 0 42px #00e5ff, 0 0 70px #8b5cf6, 0 22px 50px rgba(0,0,0,.7) }
     }
     .tagline{color:#cfe7ff; font-weight:700; margin:6px 0 14px}
+
+    .profile-photo-wrap{display:flex; justify-content:center; margin:10px 0 18px; perspective:900px}
+    .profile-photo{
+      width:min(280px,72vw); aspect-ratio:1; border-radius:34px; object-fit:cover;
+      border:2px solid rgba(0,229,255,.75);
+      box-shadow:0 0 28px rgba(0,229,255,.35), 0 24px 70px rgba(0,0,0,.55), inset 0 0 22px rgba(255,255,255,.1);
+      transform:rotateY(-8deg) rotateX(4deg); transition:.35s ease;
+    }
+    .profile-photo:hover{transform:rotateY(0) rotateX(0) scale(1.03); box-shadow:0 0 38px rgba(0,255,149,.45), 0 28px 80px rgba(0,0,0,.62)}
     .myst{color:#83ffd3; font-weight:900}
 
     main{max-width:1200px; margin:auto; padding:8px 18px 70px}
@@ -179,6 +188,9 @@
   <!-- بطل -->
   <section class="hero" id="home">
     <h1 class="reveal">👨‍💻 جارالله ابن ياسر الشامي</h1>
+    <div class="profile-photo-wrap reveal">
+      <img class="profile-photo" src="assets/profile-photo.svg" alt="صورة جارالله ياسر الشامي" loading="eager" />
+    </div>
     <p class="tagline reveal">“<span class="myst" id="typewrite"></span>”</p>
     <div class="badges reveal">
       <span class="badge"><i class="fa-solid fa-bolt"></i> أداء ثابت</span>
